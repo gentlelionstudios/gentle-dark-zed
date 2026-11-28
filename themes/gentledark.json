@@ -19,8 +19,6 @@
         "deleted": "#AA464C",
         "deleted.background": null,
         "deleted.border": null,
-        "diff.plus": "#489D8F",
-        "diff.minus": "#D47D7D",
         "drop_target.background": "#36424C",
         "editor.active_line_number": "#B5B3AD",
         "editor.active_line.background": "#1C364A",
@@ -178,6 +176,11 @@
             "font_style": null,
             "font_weight": null
           },
+          "boolean": {
+            "color": "#A6D0D9",
+            "font_style": null,
+            "font_weight": null
+          },
           "comment": {
             "color": "#62717D",
             "font_style": "italic",
@@ -198,6 +201,16 @@
             "font_style": null,
             "font_weight": null
           },
+          "diff.minus": {
+            "color": "#D47D7D",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.plus": {
+            "color": "#489D8F",
+            "font_style": null,
+            "font_weight": null
+          },
           "function": {
             "color": "#6D8FB7",
             "font_style": null,
@@ -210,6 +223,11 @@
           },
           "function.method": {
             "color": "#6D8FB7",
+            "font_style": null,
+            "font_weight": null
+          },
+          "hint": {
+            "color": "#8A949C",
             "font_style": null,
             "font_weight": null
           },
@@ -238,6 +256,11 @@
             "font_style": null,
             "font_weight": null
           },
+          "preproc": {
+            "color": "#D47D7D",
+            "font_style": null,
+            "font_weight": null
+          },
           "property": {
             "color": "#C072AD",
             "font_style": null,
@@ -248,10 +271,30 @@
             "font_style": null,
             "font_weight": null
           },
+          "string.escape": {
+            "color": "#A6D0D9",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.regex": {
+            "color": "#A6D0D9",
+            "font_style": null,
+            "font_weight": null
+          },
           "tag": {
             "color": "#D59E7B",
             "font_style": null,
             "font_weight": null
+          },
+          "text.literal": {
+            "color": "#489D8F",
+            "font_style": null,
+            "font_weight": null
+          },
+          "title": {
+            "color": "#D59E7B",
+            "font_style": null,
+            "font_weight": 700
           },
           "type": {
             "color": "#D59E7B",
@@ -260,6 +303,11 @@
           },
           "variable": {
             "color": null,
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.special": {
+            "color": "#D47D7D",
             "font_style": null,
             "font_weight": null
           }

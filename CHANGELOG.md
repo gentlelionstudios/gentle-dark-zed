@@ -5,14 +5,15 @@
 ### Clearer highlights and more consistent colors
 
 - Selected text is easier to see
-- The search result with the cursor stands out from the others
-- When the cursor is on a variable, the places where it's changed are highlighted without hiding the text
-- Error text is easier to read, and errors and warnings get a subtle background tint
-- Buttons, menus, icons, indent guides, and focused panels match the theme instead of Zed's default grey and blue
-- Toolbar buttons no longer show dark boxes behind them
-- Doc comments, function and method names, and Markdown links match the rest of the theme, and links brighten on hover
-- Git changes, diffs, git blame, and collaborators' cursors now use the theme's colors
-- A few colors that didn't quite match the theme have been fixed
+- The current search result stands out
+- Variable write highlights no longer hide the text
+- Errors are easier to read, and errors and warnings are tinted
+- Buttons, menus, icons, and focus borders use theme colors
+- Toolbar buttons no longer show dark boxes
+- Doc comments, methods, and Markdown links use theme colors
+- Git status, diffs, blame, and collaborator cursors use theme colors
+- More syntax uses theme colors, including self, booleans, regexes, and Markdown headings
+- A few off-theme colors have been fixed
 
 ## 1.2.2 - 2025-11-30
 
