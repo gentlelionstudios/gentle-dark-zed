@@ -8,6 +8,8 @@
 - The search result with the cursor stands out from the others
 - When the cursor is on a variable, the places where it's changed are highlighted without hiding the text
 - Error text is easier to read, and errors and warnings get a subtle background tint
+- Buttons, menus, icons, indent guides, and focused panels match the theme instead of Zed's default grey and blue
+- Toolbar buttons no longer show dark boxes behind them
 
 ## 1.2.2 - 2025-11-30
 
