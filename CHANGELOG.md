@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0 - 2026-11-28
+
+### Clearer highlights and more consistent colors
+
 ## 1.2.2 - 2025-11-30
 
 Add colors:
