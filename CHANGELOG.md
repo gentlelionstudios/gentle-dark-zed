@@ -12,6 +12,7 @@
 - Toolbar buttons no longer show dark boxes behind them
 - Doc comments, function and method names, and Markdown links match the rest of the theme, and links brighten on hover
 - Git changes, diffs, git blame, and collaborators' cursors now use the theme's colors
+- A few colors that didn't quite match the theme have been fixed
 
 ## 1.2.2 - 2025-11-30
 
