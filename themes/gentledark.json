@@ -19,6 +19,8 @@
         "deleted": "#AA464C",
         "deleted.background": null,
         "deleted.border": null,
+        "diff.plus": "#489D8F",
+        "diff.minus": "#D47D7D",
         "drop_target.background": "#32424C",
         "editor.active_line_number": "#B5B3AD",
         "editor.active_line.background": "#1C364A",
@@ -68,7 +70,7 @@
         "pane.focused_border": "#6D8FB7",
         "panel.background": "#122330",
         "panel.focused_border": "#6D8FB7",
-        "renamed": null,
+        "renamed": "#6D8FB7",
         "renamed.background": null,
         "renamed.border": null,
         "search.active_match_background": "#D59E7B47",
@@ -118,6 +120,13 @@
         "version_control.added": "#489D8F",
         "version_control.modified": "#D59E7B",
         "version_control.deleted": "#AA464C",
+        "version_control.renamed": "#6D8FB7",
+        "version_control.conflict": "#D47D7D",
+        "version_control.ignored": "#62717D",
+        "version_control.word_added": "#489D8F40",
+        "version_control.word_deleted": "#AA464C40",
+        "version_control.conflict_marker.ours": "#489D8F33",
+        "version_control.conflict_marker.theirs": "#6D8FB733",
         "warning": "#D59E7B",
         "warning.background": null,
         "warning.border": "#D59E7B",
@@ -126,6 +135,41 @@
             "cursor": "#B5B3AD",
             "selection": "#2A516F",
             "background": "#2A516F"
+          },
+          {
+            "cursor": "#D59E7B",
+            "selection": "#D59E7B3D",
+            "background": "#D59E7B3D"
+          },
+          {
+            "cursor": "#489D8F",
+            "selection": "#489D8F3D",
+            "background": "#489D8F3D"
+          },
+          {
+            "cursor": "#C072AD",
+            "selection": "#C072AD3D",
+            "background": "#C072AD3D"
+          },
+          {
+            "cursor": "#A6D0D9",
+            "selection": "#A6D0D93D",
+            "background": "#A6D0D93D"
+          },
+          {
+            "cursor": "#D47D7D",
+            "selection": "#D47D7D3D",
+            "background": "#D47D7D3D"
+          },
+          {
+            "cursor": "#A296C0",
+            "selection": "#A296C03D",
+            "background": "#A296C03D"
+          },
+          {
+            "cursor": "#6D8FB7",
+            "selection": "#6D8FB73D",
+            "background": "#6D8FB73D"
           }
         ],
         "syntax": {
