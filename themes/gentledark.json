@@ -61,7 +61,7 @@
         "info": "#6D8FB7",
         "info.background": "#5a93a220",
         "info.border": null,
-        "link_text.hover": "#62717D",
+        "link_text.hover": "#A6D0D9",
         "modified": "#D59E7B",
         "modified.background": null,
         "modified.border": null,
@@ -134,6 +134,16 @@
             "font_style": null,
             "font_weight": null
           },
+          "comment": {
+            "color": "#62717D",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.doc": {
+            "color": "#62717D",
+            "font_style": "italic",
+            "font_weight": null
+          },
           "constant": {
             "color": "#A296C0",
             "font_style": null,
@@ -144,18 +154,33 @@
             "font_style": null,
             "font_weight": null
           },
-          "comment": {
-            "color": "#62717D",
-            "font_style": "italic",
+          "function": {
+            "color": "#6D8FB7",
+            "font_style": null,
             "font_weight": null
           },
-          "function": {
+          "function.definition": {
+            "color": "#6D8FB7",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.method": {
             "color": "#6D8FB7",
             "font_style": null,
             "font_weight": null
           },
           "keyword": {
             "color": "#D47D7D",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_text": {
+            "color": "#6D8FB7",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_uri": {
+            "color": "#6D8FB7",
             "font_style": null,
             "font_weight": null
           },

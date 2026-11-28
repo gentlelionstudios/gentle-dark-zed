@@ -10,6 +10,7 @@
 - Error text is easier to read, and errors and warnings get a subtle background tint
 - Buttons, menus, icons, indent guides, and focused panels match the theme instead of Zed's default grey and blue
 - Toolbar buttons no longer show dark boxes behind them
+- Doc comments, function and method names, and Markdown links match the rest of the theme, and links brighten on hover
 
 ## 1.2.2 - 2025-11-30
 
