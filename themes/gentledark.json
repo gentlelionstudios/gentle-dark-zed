@@ -23,7 +23,7 @@
         "editor.background": "#152837",
         "editor.document_highlight.bracket_background": "#264862",
         "editor.document_highlight.read_background": "#36424C",
-        "editor.document_highlight.write_background": "#62717D",
+        "editor.document_highlight.write_background": "#A296C026",
         "editor.foreground": "#B5B3AD",
         "editor.gutter.background": "#122330",
         "editor.highlighted_line.background": "#1C364A",
@@ -58,6 +58,7 @@
         "renamed": null,
         "renamed.background": null,
         "renamed.border": null,
+        "search.active_match_background": "#D59E7B47",
         "search.match_background": "#23435D",
         "scrollbar.thumb.hover_background": "#62717DA5",
         "scrollbar.thumb.background": "#62717D5A",
@@ -109,8 +110,8 @@
         "players": [
           {
             "cursor": "#B5B3AD",
-            "selection": "#1E394E",
-            "background": "#1E394E"
+            "selection": "#2A516F",
+            "background": "#2A516F"
           }
         ],
         "syntax": {
