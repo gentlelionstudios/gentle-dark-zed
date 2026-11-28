@@ -31,8 +31,9 @@
         "editor.subheader.background": "#122330",
         "element.background": "#122330",
         "elevated_surface.background": "#122330",
-        "error": "#AA464C",
-        "error.background": "#152837",
+        "error": "#D47D7D",
+        "error.background": null,
+        "error.border": "#D47D7D",
         "ghost_element.background": "#122330",
         "ghost_element.hover": null,
         "ghost_element.active": null,
@@ -105,7 +106,7 @@
         "version_control.modified": "#D59E7B",
         "version_control.deleted": "#AA464C",
         "warning": "#D59E7B",
-        "warning.background": "#152837",
+        "warning.background": null,
         "warning.border": "#D59E7B",
         "players": [
           {
