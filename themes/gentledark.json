@@ -111,6 +111,7 @@
         "toolbar.background": "#152837",
         "terminal.background": "#122330",
         "terminal.foreground": "#B5B3AD",
+        "terminal.ansi.background": "#122330",
         "terminal.ansi.black": "#62717DCD",
         "terminal.ansi.bright_black": "#62717D",
         "terminal.ansi.blue": "#6D8FB7CD",
