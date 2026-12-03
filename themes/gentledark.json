@@ -42,7 +42,7 @@
         "element.disabled": "#00000000",
         "elevated_surface.background": "#122330",
         "error": "#D47D7D",
-        "error.background": null,
+        "error.background": "#D47D7D40",
         "error.border": "#D47D7D",
         "ghost_element.background": "#00000000",
         "ghost_element.hover": "#1C364A",
@@ -50,6 +50,7 @@
         "ghost_element.selected": "#264862",
         "ghost_element.disabled": "#00000000",
         "hint": "#6D8FB7",
+        "hint.background": "#6D8FB740",
         "icon": "#B5B3AD",
         "icon.muted": "#62717D",
         "icon.disabled": "#62717D",
@@ -126,7 +127,7 @@
         "version_control.conflict_marker.ours": "#489D8F33",
         "version_control.conflict_marker.theirs": "#6D8FB733",
         "warning": "#D59E7B",
-        "warning.background": null,
+        "warning.background": "#D59E7B40",
         "warning.border": "#D59E7B",
         "players": [
           {
