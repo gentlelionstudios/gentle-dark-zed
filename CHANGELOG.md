@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.3.1 - 2026-12-02
+
+### Fixes
+
+- Warning popovers are no longer bright yellow
+- Info and hint popovers, status buttons, and edit predictions no longer use Zed's default colors
+- Info popovers are tinted as strongly as errors and warnings
+- Panel indent guides, wrap guides, drop targets, and disabled borders no longer use Zed's default colors
+- Breakpoints and the debugger's current line no longer use Zed's default colors
+- Reverse-video terminal text and the character under the terminal cursor are no longer near-black
+- Markdown italic and bold text no longer show as plain text, and bold text is brighter
+
 ## 1.3.0 - 2026-11-28
 
 ### Clearer highlights and more consistent colors
