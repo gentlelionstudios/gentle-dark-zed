@@ -232,6 +232,16 @@
             "font_style": null,
             "font_weight": null
           },
+          "emphasis": {
+            "color": null,
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "emphasis.strong": {
+            "color": "#E1E1DE",
+            "font_style": null,
+            "font_weight": 700
+          },
           "function": {
             "color": "#6D8FB7",
             "font_style": null,
